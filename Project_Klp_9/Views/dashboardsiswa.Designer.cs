@@ -40,15 +40,15 @@
             pictureBox1 = new PictureBox();
             label1 = new Label();
             panel2 = new Panel();
+            label10 = new Label();
             label4 = new Label();
             label3 = new Label();
             panel3 = new Panel();
+            label9 = new Label();
+            label8 = new Label();
+            label7 = new Label();
             label5 = new Label();
             label6 = new Label();
-            label7 = new Label();
-            label8 = new Label();
-            label9 = new Label();
-            label10 = new Label();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             panel2.SuspendLayout();
@@ -66,7 +66,7 @@
             panel1.Controls.Add(button1);
             panel1.Controls.Add(pictureBox1);
             panel1.Controls.Add(label1);
-            panel1.Location = new Point(3, 37);
+            panel1.Location = new Point(0, 44);
             panel1.Name = "panel1";
             panel1.Size = new Size(362, 734);
             panel1.TabIndex = 3;
@@ -167,16 +167,28 @@
             panel2.Size = new Size(694, 130);
             panel2.TabIndex = 4;
             // 
+            // label10
+            // 
+            label10.AutoSize = true;
+            label10.Font = new Font("Segoe Fluent Icons", 12F, FontStyle.Underline, GraphicsUnit.Point, 0);
+            label10.ForeColor = SystemColors.ControlDarkDark;
+            label10.Location = new Point(125, 95);
+            label10.Name = "label10";
+            label10.Size = new Size(149, 24);
+            label10.TabIndex = 12;
+            label10.Text = "Kelas : XI RPL 2";
+            // 
             // label4
             // 
             label4.AutoSize = true;
             label4.Font = new Font("Segoe Fluent Icons", 20F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label4.ForeColor = SystemColors.ControlDarkDark;
-            label4.Location = new Point(125, 13);
+            label4.Location = new Point(125, 9);
             label4.Name = "label4";
-            label4.Size = new Size(174, 40);
+            label4.Size = new Size(182, 40);
             label4.TabIndex = 11;
-            label4.Text = "Aliqa lalaka";
+            label4.Text = "Alifah lalaka";
+            label4.Click += label4_Click;
             // 
             // label3
             // 
@@ -201,6 +213,40 @@
             panel3.Size = new Size(694, 130);
             panel3.TabIndex = 12;
             // 
+            // label9
+            // 
+            label9.AutoSize = true;
+            label9.Font = new Font("Segoe Fluent Icons", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label9.ForeColor = SystemColors.ControlDarkDark;
+            label9.Location = new Point(428, 79);
+            label9.Name = "label9";
+            label9.Size = new Size(110, 36);
+            label9.TabIndex = 14;
+            label9.Text = "GENAP";
+            label9.Click += label9_Click;
+            // 
+            // label8
+            // 
+            label8.AutoSize = true;
+            label8.Font = new Font("Segoe Fluent Icons", 14F, FontStyle.Underline, GraphicsUnit.Point, 0);
+            label8.ForeColor = SystemColors.ControlDarkDark;
+            label8.Location = new Point(428, 42);
+            label8.Name = "label8";
+            label8.Size = new Size(103, 28);
+            label8.TabIndex = 13;
+            label8.Text = "Semester";
+            // 
+            // label7
+            // 
+            label7.AutoSize = true;
+            label7.Font = new Font("Segoe Fluent Icons", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label7.ForeColor = SystemColors.ControlDarkDark;
+            label7.Location = new Point(80, 79);
+            label7.Name = "label7";
+            label7.Size = new Size(143, 36);
+            label7.TabIndex = 12;
+            label7.Text = "2026/2027";
+            // 
             // label5
             // 
             label5.AutoSize = true;
@@ -223,51 +269,6 @@
             label6.Size = new Size(143, 28);
             label6.TabIndex = 10;
             label6.Text = "Tahun Ajaran";
-            // 
-            // label7
-            // 
-            label7.AutoSize = true;
-            label7.Font = new Font("Segoe Fluent Icons", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label7.ForeColor = SystemColors.ControlDarkDark;
-            label7.Location = new Point(80, 79);
-            label7.Name = "label7";
-            label7.Size = new Size(143, 36);
-            label7.TabIndex = 12;
-            label7.Text = "2026/2027";
-            // 
-            // label8
-            // 
-            label8.AutoSize = true;
-            label8.Font = new Font("Segoe Fluent Icons", 14F, FontStyle.Underline, GraphicsUnit.Point, 0);
-            label8.ForeColor = SystemColors.ControlDarkDark;
-            label8.Location = new Point(428, 42);
-            label8.Name = "label8";
-            label8.Size = new Size(103, 28);
-            label8.TabIndex = 13;
-            label8.Text = "Semester";
-            // 
-            // label9
-            // 
-            label9.AutoSize = true;
-            label9.Font = new Font("Segoe Fluent Icons", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label9.ForeColor = SystemColors.ControlDarkDark;
-            label9.Location = new Point(428, 79);
-            label9.Name = "label9";
-            label9.Size = new Size(110, 36);
-            label9.TabIndex = 14;
-            label9.Text = "GENAP";
-            label9.Click += label9_Click;
-            // 
-            // label10
-            // 
-            label10.AutoSize = true;
-            label10.Font = new Font("Segoe Fluent Icons", 12F, FontStyle.Underline, GraphicsUnit.Point, 0);
-            label10.ForeColor = SystemColors.ControlDarkDark;
-            label10.Location = new Point(125, 95);
-            label10.Name = "label10";
-            label10.Size = new Size(149, 24);
-            label10.TabIndex = 12;
-            label10.Text = "Kelas : XI RPL 2";
             // 
             // dashboardsiswa
             // 

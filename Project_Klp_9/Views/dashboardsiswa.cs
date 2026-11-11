@@ -24,5 +24,10 @@ namespace Project_Klp_9.Views
         {
 
         }
+
+        private void label4_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
