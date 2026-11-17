@@ -34,5 +34,12 @@ namespace Project_Klp_9.Views
         {
 
         }
+
+        private void button5_Click(object sender, EventArgs e)
+        {
+            this.Hide();
+            DataSiswah form = new DataSiswah();
+            form.Show();
+        }
     }
 }

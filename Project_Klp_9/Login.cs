@@ -104,5 +104,25 @@ namespace Project_Klp_9
                 MessageBox.Show(Message, "Gagal Login", MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
         }
+
+        private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void LoginForm_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label2_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void panel1_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
     }
 }

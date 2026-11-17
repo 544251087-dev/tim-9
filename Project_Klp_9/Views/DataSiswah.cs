@@ -15,10 +15,7 @@ namespace Project_Klp_9.Views
         {
             InitializeComponent();
 
-            GraphicsPath path = new GraphicsPath();
-            path.AddEllipse(0, 0, picProfil.Width, picProfil.Height);
-
-            picProfil.Region = new Region(path);
+    
         }
 
         private void button1_Click(object sender, EventArgs e)
@@ -57,6 +54,31 @@ namespace Project_Klp_9.Views
         }
 
         private void label2_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button5_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void pictureBox1_Click_1(object sender, EventArgs e)
+        {
+
+        }
+
+        private void pictureBox3_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void pictureBox2_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void pictureBox4_Click(object sender, EventArgs e)
         {
 
         }

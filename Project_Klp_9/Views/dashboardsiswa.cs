@@ -68,16 +68,51 @@ namespace Project_Klp_9.Views
         private void label12_Click(object sender, EventArgs e)
         {
             // Hasil Poin Pelanggaran
-            
+
         }
 
         private void label11_Click(object sender, EventArgs e)
         {
             // Hasil Poin Jiwa
-            
+
         }
 
-        private void label4_Click(object sender, EventArgs e)
+        private void label7_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label14_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label3_Click_1(object sender, EventArgs e)
+        {
+
+        }
+
+        private void dashboardsiswa_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void pictureBox8_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void pictureBox7_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label10_Click_1(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label8_Click(object sender, EventArgs e)
         {
 
         }

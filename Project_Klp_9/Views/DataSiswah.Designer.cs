@@ -33,7 +33,7 @@
             label2 = new Label();
             label3 = new Label();
             panel2 = new Panel();
-            picProfil = new PictureBox();
+            pictureBox4 = new PictureBox();
             label14 = new Label();
             label13 = new Label();
             label10 = new Label();
@@ -66,7 +66,7 @@
             pictureBox3 = new PictureBox();
             label20 = new Label();
             panel2.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)picProfil).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox4).BeginInit();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             panel3.SuspendLayout();
@@ -80,7 +80,7 @@
             label1.AutoSize = true;
             label1.Font = new Font("Segoe UI", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label1.ForeColor = SystemColors.ControlDarkDark;
-            label1.Location = new Point(396, 37);
+            label1.Location = new Point(399, 46);
             label1.Name = "label1";
             label1.Size = new Size(190, 48);
             label1.TabIndex = 1;
@@ -91,7 +91,7 @@
             label2.AutoSize = true;
             label2.Font = new Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label2.ForeColor = SystemColors.ControlDarkDark;
-            label2.Location = new Point(406, 83);
+            label2.Location = new Point(406, 94);
             label2.Name = "label2";
             label2.Size = new Size(165, 28);
             label2.TabIndex = 2;
@@ -111,7 +111,7 @@
             // 
             // panel2
             // 
-            panel2.Controls.Add(picProfil);
+            panel2.Controls.Add(pictureBox4);
             panel2.Controls.Add(label14);
             panel2.Controls.Add(label13);
             panel2.Controls.Add(label10);
@@ -122,16 +122,16 @@
             panel2.Size = new Size(361, 178);
             panel2.TabIndex = 5;
             // 
-            // picProfil
+            // pictureBox4
             // 
-            picProfil.Image = Properties.Resources.download;
-            picProfil.Location = new Point(23, 62);
-            picProfil.Name = "picProfil";
-            picProfil.Size = new Size(75, 66);
-            picProfil.SizeMode = PictureBoxSizeMode.Zoom;
-            picProfil.TabIndex = 15;
-            picProfil.TabStop = false;
-            picProfil.Click += pictureBox1_Click;
+            pictureBox4.Image = (Image)resources.GetObject("pictureBox4.Image");
+            pictureBox4.Location = new Point(18, 16);
+            pictureBox4.Name = "pictureBox4";
+            pictureBox4.Size = new Size(101, 142);
+            pictureBox4.SizeMode = PictureBoxSizeMode.StretchImage;
+            pictureBox4.TabIndex = 17;
+            pictureBox4.TabStop = false;
+            pictureBox4.Click += pictureBox4_Click;
             // 
             // label14
             // 
@@ -205,13 +205,14 @@
             // 
             // pictureBox1
             // 
-            pictureBox1.Image = Properties.Resources.download;
-            pictureBox1.Location = new Point(23, 62);
+            pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
+            pictureBox1.Location = new Point(18, 16);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(75, 66);
-            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox1.Size = new Size(101, 142);
+            pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
             pictureBox1.TabIndex = 15;
             pictureBox1.TabStop = false;
+            pictureBox1.Click += pictureBox1_Click_1;
             // 
             // label6
             // 
@@ -283,13 +284,14 @@
             // 
             // pictureBox2
             // 
-            pictureBox2.Image = Properties.Resources.download;
-            pictureBox2.Location = new Point(23, 62);
+            pictureBox2.Image = (Image)resources.GetObject("pictureBox2.Image");
+            pictureBox2.Location = new Point(12, 16);
             pictureBox2.Name = "pictureBox2";
-            pictureBox2.Size = new Size(75, 66);
-            pictureBox2.SizeMode = PictureBoxSizeMode.Zoom;
-            pictureBox2.TabIndex = 15;
+            pictureBox2.Size = new Size(101, 142);
+            pictureBox2.SizeMode = PictureBoxSizeMode.StretchImage;
+            pictureBox2.TabIndex = 16;
             pictureBox2.TabStop = false;
+            pictureBox2.Click += pictureBox2_Click;
             // 
             // label12
             // 
@@ -349,17 +351,18 @@
             // 
             // textBox2
             // 
-            textBox2.Location = new Point(406, 129);
+            textBox2.Location = new Point(406, 134);
             textBox2.Margin = new Padding(4);
             textBox2.Multiline = true;
             textBox2.Name = "textBox2";
-            textBox2.PlaceholderText = "Username";
-            textBox2.Size = new Size(769, 44);
+            textBox2.PlaceholderText = "Search";
+            textBox2.Size = new Size(769, 39);
             textBox2.TabIndex = 17;
             textBox2.TextChanged += textBox2_TextChanged;
             // 
             // panel4
             // 
+            panel4.BackColor = Color.DarkRed;
             panel4.Controls.Add(button7);
             panel4.Controls.Add(label19);
             panel4.Controls.Add(button6);
@@ -388,7 +391,7 @@
             // 
             label19.AutoSize = true;
             label19.Font = new Font("Segoe Fluent Icons", 12F, FontStyle.Underline, GraphicsUnit.Point, 0);
-            label19.ForeColor = SystemColors.ControlDarkDark;
+            label19.ForeColor = SystemColors.ButtonHighlight;
             label19.Location = new Point(39, 455);
             label19.Name = "label19";
             label19.Size = new Size(51, 24);
@@ -412,6 +415,7 @@
             button5.TabIndex = 7;
             button5.Text = "Data siswa";
             button5.UseVisualStyleBackColor = true;
+            button5.Click += button5_Click;
             // 
             // button4
             // 
@@ -458,12 +462,13 @@
             pictureBox3.SizeMode = PictureBoxSizeMode.StretchImage;
             pictureBox3.TabIndex = 2;
             pictureBox3.TabStop = false;
+            pictureBox3.Click += pictureBox3_Click;
             // 
             // label20
             // 
             label20.AutoSize = true;
             label20.Font = new Font("Segoe UI Semibold", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label20.ForeColor = SystemColors.ControlDarkDark;
+            label20.ForeColor = SystemColors.ButtonHighlight;
             label20.Location = new Point(131, 30);
             label20.Name = "label20";
             label20.Size = new Size(138, 48);
@@ -474,6 +479,7 @@
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
+            BackColor = SystemColors.ButtonHighlight;
             ClientSize = new Size(1212, 750);
             Controls.Add(panel4);
             Controls.Add(textBox2);
@@ -487,7 +493,7 @@
             Text = "DataSiswah";
             panel2.ResumeLayout(false);
             panel2.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)picProfil).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox4).EndInit();
             panel1.ResumeLayout(false);
             panel1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
@@ -511,7 +517,6 @@
         private Label label5;
         private Label label14;
         private Label label13;
-        private PictureBox picProfil;
         private Panel panel1;
         private PictureBox pictureBox1;
         private Label label6;
@@ -520,7 +525,6 @@
         private Label label9;
         private Label label11;
         private Panel panel3;
-        private PictureBox pictureBox2;
         private Label label12;
         private Label label15;
         private Label label16;
@@ -538,5 +542,7 @@
         private Button button8;
         private PictureBox pictureBox3;
         private Label label20;
+        private PictureBox pictureBox4;
+        private PictureBox pictureBox2;
     }
 }

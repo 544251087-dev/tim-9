@@ -76,7 +76,7 @@
             // 
             label1.AutoSize = true;
             label1.Font = new Font("Segoe UI Semibold", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label1.ForeColor = SystemColors.ControlDarkDark;
+            label1.ForeColor = SystemColors.ButtonHighlight;
             label1.Location = new Point(131, 30);
             label1.Name = "label1";
             label1.Size = new Size(138, 48);
@@ -86,6 +86,7 @@
             // 
             // panel1
             // 
+            panel1.BackColor = Color.DarkRed;
             panel1.Controls.Add(button7);
             panel1.Controls.Add(label2);
             panel1.Controls.Add(button6);
@@ -114,7 +115,7 @@
             // 
             label2.AutoSize = true;
             label2.Font = new Font("Segoe Fluent Icons", 12F, FontStyle.Underline, GraphicsUnit.Point, 0);
-            label2.ForeColor = SystemColors.ControlDarkDark;
+            label2.ForeColor = SystemColors.ButtonHighlight;
             label2.Location = new Point(39, 455);
             label2.Name = "label2";
             label2.Size = new Size(51, 24);
@@ -139,6 +140,7 @@
             button5.TabIndex = 7;
             button5.Text = "Data siswa";
             button5.UseVisualStyleBackColor = true;
+            button5.Click += button5_Click;
             // 
             // button4
             // 
@@ -201,7 +203,7 @@
             label4.AutoSize = true;
             label4.Font = new Font("Segoe Fluent Icons", 20F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label4.ForeColor = SystemColors.ControlDarkDark;
-            label4.Location = new Point(103, 30);
+            label4.Location = new Point(118, 30);
             label4.Name = "label4";
             label4.Size = new Size(51, 40);
             label4.TabIndex = 11;
@@ -347,6 +349,7 @@
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
+            BackColor = SystemColors.ButtonHighlight;
             ClientSize = new Size(1212, 750);
             Controls.Add(panel5);
             Controls.Add(panel6);
